@@ -1,0 +1,13 @@
+variables:
+  d4a_v4:
+    type: "complex"
+    default:
+      spark_version: 18.x-scala2.13
+      azure_attributes:
+        first_on_demand: 1
+        spot_bid_max_price: -1
+      node_type_id: Standard_D4a_v4
+      data_security_mode: DATA_SECURITY_MODE_AUTO
+      runtime_engine: STANDARD
+      kind: CLASSIC_PREVIEW
+      is_single_node: true
