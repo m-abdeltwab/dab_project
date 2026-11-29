@@ -1,5 +1,4 @@
 coverage==7.17.5
--e file:///home/ubuntu/projects/databricks-ci-cd/dab_project
 iniconfig==1.1.1
 packaging==24.2
 pluggy==1.5.0
